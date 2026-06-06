@@ -1,0 +1,16 @@
+{
+  "name": "baseball-warriors",
+  "version": "0.1.0",
+  "description": "Baseball Warriors – beat-em-up prototype",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && cp -r assets dist/assets",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  }
+}

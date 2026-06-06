@@ -1,0 +1,26 @@
+{
+  "frameWidth": 140,
+  "frameHeight": 140,
+  "animations": {
+    "idle": {
+      "start": 0,
+      "count": 4
+    },
+    "walk": {
+      "start": 4,
+      "count": 8
+    },
+    "attack": {
+      "start": 12,
+      "count": 8
+    },
+    "attack2": {
+      "start": 20,
+      "count": 8
+    },
+    "catch": {
+      "start": 28,
+      "count": 8
+    }
+  }
+}
